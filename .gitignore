@@ -2,7 +2,8 @@
 *.o
 *.out
 *.exe
-a.out
+movie
+dist/
 
 # OS / editor files
 .DS_Store

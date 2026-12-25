@@ -1,42 +1,63 @@
 # 🎬 Movie Ticket Booking System
 
-![C](https://img.shields.io/badge/Language-C-00599C?style=flat-square&logo=c&logoColor=white)
-![Type](https://img.shields.io/badge/Type-CLI-lightgrey?style=flat-square)
+<p>
+  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
+  <img alt="Terminal app" src="https://img.shields.io/badge/terminal_app-4A4A55?style=for-the-badge">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3FB950?style=for-the-badge">
+</p>
 
-A terminal app in C where you pick a movie, see which seats are free, and book one. After booking, you get a ticket printed right in the console. 🍿
+A tiny ticket counter in the terminal. Pick a movie, choose a free seat and get your ticket. 🍿
 
-I built it to get comfortable with **2D arrays** (the seat map) and keeping track of state across a menu loop.
+I built it in C in 2023 to get comfortable with 2D arrays, which hold the seat map.
 
----
+### 🔗 [Try the live demo](https://abdullahaljubayer-101.github.io/movie-ticket-booking-system/)
 
-## ✨ Features
+It runs in your browser, nothing to install. Type `2` to buy a ticket.
 
-- 🎞️ 3 movies to choose from: *Avengers: Infinity War*, *Captain Marvel* and *Spider-Man: Homecoming*
-- 💺 A 5 × 5 seat map per movie (`A1` to `E5`)
-- ✅ Booked seats are marked on the map, so the same seat can't be sold twice
+## 📸 Screenshots
+
+| Buy a ticket | Booked seats show as `XX` |
+| --- | --- |
+| ![Buying a ticket](screenshots/ticket.png) | ![Seat map with booked seats](screenshots/seat-map.png) |
+
+## ✨ What it does
+
+- 🎞️ Shows 3 movies: *Avengers: Infinity War*, *Captain Marvel* and *Spider-Man: Homecoming*
+- 💺 Shows 25 seats for each movie, from `A1` to `E5`
+- 🚫 Never sells the same seat twice
 - 🎟️ Prints a ticket with your name, phone number, movie and seat
 
-## 🚀 Run it
+## 🚀 Run it on your computer
+
+You need a C compiler like GCC.
 
 ```bash
-gcc "Movie Ticket Booking System.c" -o movie
+git clone https://github.com/abdullahaljubayer-101/movie-ticket-booking-system.git
+cd movie-ticket-booking-system
+gcc src/main.c -o movie
 ./movie
 ```
 
-```text
-=====Movie Ticket Booking System=====
- 1. Show All Movie.
- 2. Buy a Ticket.
- 3. Exit.
-```
+> 📝 Bookings live in memory, so all seats are free again when you restart the program.
 
-Choose **Buy a Ticket**, pick a movie number, then type a seat like `B3`.
+## 📂 What's inside
+
+```text
+movie-ticket-booking-system/
+├── src/main.c     # the whole program
+├── web/           # puts the same program on a web page
+└── screenshots/
+```
 
 ## 🧠 What I practiced
 
-- Arrays of structs, with a 2D `bool` array inside each one
-- Converting user input like `B3` into array indexes
-- Keeping a simple menu loop clean and readable
+- An array of structs with a 2D array inside each one
+- Turning a seat like `B3` into a row and a column
+- Keeping track of bookings while the program runs
+
+## 📄 License
+
+[MIT](LICENSE). You are free to use, change and share this code.
 
 ---
 
